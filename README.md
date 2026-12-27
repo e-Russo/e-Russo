@@ -1,0 +1,58 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Arsenic Acid" src="./assets/header-light.svg" width="100%">
+</picture>
+
+<br>
+<br>
+
+### (01) — ABOUT
+
+Frontend engineer with several years of experience in enterprise environments.<br>
+Background in Computer Science and Computer Engineering.<br>
+Focused on TypeScript, React ecosystems and carefully built interfaces.
+
+<br>
+
+### (02) — WORK
+
+Fashion & retail e-commerce<br>
+Enterprise CRM platforms<br>
+B2B SaaS and web portals
+
+<br>
+
+### (03) — STACK
+
+<sub>LANGUAGES</sub><br>
+JavaScript / TypeScript / Java / Python / C / Apex / Lua
+
+<sub>FRONTEND</sub><br>
+React / React Router / Next.js / TanStack / Axios / Chakra UI / Sass / jQuery / Astro / LWC
+
+<sub>TESTING</sub><br>
+Jest / Vitest
+
+<sub>BACKEND</sub><br>
+Node.js / Express / Spring Boot / PHP
+
+<sub>DATA</sub><br>
+MySQL / MongoDB / SOQL / SOSL
+
+<sub>PLATFORMS</sub><br>
+Salesforce / Shopify / WordPress / CoreMedia
+
+<sub>TOOLING</sub><br>
+Git / GitHub / GitLab / Bitbucket / Docker / Nginx / Ubuntu / ESLint / Prettier / Jira / ClickUp / Splunk / Google Analytics / Auth0 / Batch
+
+<br>
+
+### (04) — ELSEWHERE
+
+Gaming / Sports / Anime & Manga
+
+<br>
+
+---
+
+<sub>© 2026 e-Russo</sub>
