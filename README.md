@@ -4,7 +4,7 @@
 <br>
 <br>
 
-### (01) — ABOUT
+### <samp>(01) — ABOUT</samp>
 
 Developer with several years of experience in enterprise environments.<br>
 Background in Computer Science and Computer Engineering.<br>
@@ -13,7 +13,7 @@ Outside work, I develop mods, plugins and free-to-use tools.
 
 <br>
 
-### (02) — STACK
+### <samp>(02) — STACK</samp>
 
 <sub>LANGUAGES</sub><br>
 TypeScript / JavaScript / Java / Python / C / Apex / Lua / Batch
@@ -44,7 +44,7 @@ Auth0 / JWT / OWASP / Dependabot / CSP
 
 <br>
 
-### (03) — WORK
+### <samp>(03) — WORK</samp>
 
 <sub>E-COMMERCE</sub><br>
 International retail storefronts
