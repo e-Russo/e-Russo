@@ -58,7 +58,7 @@ Enterprise CRM across several platforms
 SaaS portals and web services
 
 <sub>SECURITY</sub><br>
-Authentication, hardening and vulnerability remediation
+Pen testing, DevSecOps practices and vulnerability remediation
 
 <br>
 
