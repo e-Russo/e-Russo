@@ -30,7 +30,7 @@ Node.js / Express / Laravel / Spring Boot / PHP
 MySQL / MongoDB / Redis / SOQL / SOSL
 
 <sub>TESTING</sub><br>
-Jest / Vitest / Playwright / Testing Library / Storybook / Pest
+Jest / Vitest / Playwright / Storybook / Pest
 
 <sub>PLATFORMS</sub><br>
 Salesforce / Shopify / WordPress / CoreMedia
