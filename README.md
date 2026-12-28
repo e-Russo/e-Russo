@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/arsenic-dark-bff547e.svg">
-  <img alt="Arsenic Acid" src="./assets/arsenic-light-bff547e.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/arsenic-dark-202612280149.svg">
+  <img alt="Arsenic Acid" src="./assets/arsenic-light-202612280149.svg" width="100%">
 </picture>
 
 <br>
@@ -15,20 +15,7 @@ Outside work, I develop mods, plugins and free-to-use tools.
 
 <br>
 
-### (02) — WORK
-
-<sub>E-COMMERCE</sub><br>
-International retail storefronts
-
-<sub>CRM</sub><br>
-Enterprise CRM across several platforms
-
-<sub>B2B</sub><br>
-SaaS portals and web services
-
-<br>
-
-### (03) — STACK
+### (02) — STACK
 
 <sub>LANGUAGES</sub><br>
 JavaScript / TypeScript / Java / Python / C / Apex / Lua
@@ -50,6 +37,19 @@ Salesforce / Shopify / WordPress / CoreMedia
 
 <sub>TOOLING</sub><br>
 Git / GitHub / GitLab / Bitbucket / Docker / Nginx / Ubuntu / ESLint / Prettier / Jira / ClickUp / Splunk / Google Analytics / Auth0 / Batch
+
+<br>
+
+### (03) — WORK
+
+<sub>E-COMMERCE</sub><br>
+International retail storefronts
+
+<sub>CRM</sub><br>
+Enterprise CRM across several platforms
+
+<sub>B2B</sub><br>
+SaaS portals and web services
 
 <br>
 
