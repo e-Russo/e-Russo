@@ -8,9 +8,9 @@
 
 ### (01) — ABOUT
 
-Frontend engineer with several years of experience in enterprise environments.<br>
+Developer with several years of experience in enterprise environments.<br>
 Background in Computer Science and Computer Engineering.<br>
-Focused on TypeScript, React ecosystems and carefully built interfaces.
+I work mostly with TypeScript and React, with an eye for detail and structure.
 
 <br>
 
