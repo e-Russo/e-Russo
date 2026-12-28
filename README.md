@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/arsenic-dark.svg">
-  <img alt="Arsenic Acid" src="./assets/arsenic-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/arsenic-dark-bff547e.svg">
+  <img alt="Arsenic Acid" src="./assets/arsenic-light-bff547e.svg" width="100%">
 </picture>
 
 <br>
