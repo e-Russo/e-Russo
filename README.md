@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/arsenic-dark-202612280149.svg">
-  <img alt="Arsenic Acid" src="./assets/arsenic-light-202612280149.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/arsenic-dark-202612280201.svg">
+  <img alt="Arsenic Acid" src="./assets/arsenic-light-202612280201.svg" width="100%">
 </picture>
 
 <br>
@@ -59,12 +59,6 @@ SaaS portals and web services
 
 <sub>SECURITY</sub><br>
 Pen testing, DevSecOps practices and vulnerability remediation
-
-<br>
-
-### (04) — ELSEWHERE
-
-Gaming / Sports / Anime & Manga
 
 <br>
 

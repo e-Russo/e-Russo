@@ -15,6 +15,6 @@
   <line x1="0" y1="344" x2="1200" y2="344" stroke="#30363d" stroke-width="1"/>
   <g font-size="13" letter-spacing="1.5" fill="#8b949e">
     <text x="0" y="372">TYPESCRIPT / REACT / ENTERPRISE WEB</text>
-    <text x="1200" y="372" text-anchor="end">(01) ABOUT&#160;&#160;&#160;(02) STACK&#160;&#160;&#160;(03) WORK&#160;&#160;&#160;(04) ELSEWHERE</text>
+    <text x="1200" y="372" text-anchor="end">(01) ABOUT&#160;&#160;&#160;(02) STACK&#160;&#160;&#160;(03) WORK</text>
   </g>
 </svg>
