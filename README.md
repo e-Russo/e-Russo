@@ -64,4 +64,4 @@ Pen testing, DevSecOps practices and vulnerability remediation
 
 ---
 
-<sub>© 2026 e-Russo</sub>
+<sub>© 2026 Arsenic Acid</sub>
