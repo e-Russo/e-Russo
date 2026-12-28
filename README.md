@@ -42,7 +42,7 @@ Git / GitHub / GitLab / Bitbucket / Docker / Nginx / Linux
 Axios / Splunk / Google Analytics
 
 <sub>SECURITY</sub><br>
-Auth0 / JWT
+Auth0 / JWT / OWASP
 
 <br>
 
