@@ -11,7 +11,7 @@
 Developer with several years of experience in enterprise environments.<br>
 Background in Computer Science and Computer Engineering.<br>
 I work mostly with TypeScript and React, with an eye for detail and structure.<br>
-Outside work, I develop mods and free-to-use tools.
+Outside work, I develop mods, plugins and free-to-use tools.
 
 <br>
 
