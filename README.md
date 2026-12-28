@@ -17,9 +17,14 @@ Outside work, I develop mods, plugins and free-to-use tools.
 
 ### (02) — WORK
 
-Fashion & retail e-commerce<br>
-Enterprise CRM platforms<br>
-B2B SaaS and web portals
+<sub>E-COMMERCE</sub><br>
+International retail storefronts
+
+<sub>CRM</sub><br>
+Enterprise CRM across several platforms
+
+<sub>B2B</sub><br>
+SaaS portals and web services
 
 <br>
 
