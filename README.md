@@ -1,7 +1,9 @@
+<a href="https://github.com/e-Russo/readme-header">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/arsenic-dark-202612280201.svg">
-  <img alt="Arsenic Acid" src="./assets/arsenic-light-202612280201.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://header.emanuele.app/header.svg?title=Arsenic%7CAcid&amp;left=A.A.&amp;right=%7Byear%7D&amp;tag=H3AsO4&amp;footer_left=TYPESCRIPT%20%2F%20REACT%20%2F%20ENTERPRISE%20WEB">
+  <img alt="Arsenic Acid" src="https://header.emanuele.app/header.svg?title=Arsenic%7CAcid&amp;left=A.A.&amp;right=%7Byear%7D&amp;tag=H3AsO4&amp;footer_left=TYPESCRIPT%20%2F%20REACT%20%2F%20ENTERPRISE%20WEB&amp;theme=light" width="100%">
 </picture>
+</a>
 
 <br>
 <br>
