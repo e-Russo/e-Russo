@@ -51,6 +51,9 @@ Enterprise CRM across several platforms
 <sub>B2B</sub><br>
 SaaS portals and web services
 
+<sub>SECURITY</sub><br>
+Authentication, hardening and vulnerability remediation
+
 <br>
 
 ### (04) — ELSEWHERE
