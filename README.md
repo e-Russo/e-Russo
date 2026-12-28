@@ -18,13 +18,10 @@ Outside work, I develop mods, plugins and free-to-use tools.
 ### (02) — STACK
 
 <sub>LANGUAGES</sub><br>
-JavaScript / TypeScript / Java / Python / C / Apex / Lua
+TypeScript / JavaScript / Java / Python / C / Apex / Lua / Batch
 
 <sub>FRONTEND</sub><br>
-React / React Router / Next.js / TanStack / Axios / Chakra UI / Sass / jQuery / Astro / LWC
-
-<sub>TESTING</sub><br>
-Jest / Vitest
+React / Next.js / React Router / TanStack / Astro / Chakra UI / Sass / LWC
 
 <sub>BACKEND</sub><br>
 Node.js / Express / Spring Boot / PHP
@@ -32,11 +29,20 @@ Node.js / Express / Spring Boot / PHP
 <sub>DATA</sub><br>
 MySQL / MongoDB / SOQL / SOSL
 
+<sub>TESTING</sub><br>
+Jest / Vitest / Playwright
+
 <sub>PLATFORMS</sub><br>
 Salesforce / Shopify / WordPress / CoreMedia
 
+<sub>DEVOPS</sub><br>
+Git / GitHub / GitLab / Bitbucket / Docker / Nginx / Linux
+
 <sub>TOOLING</sub><br>
-Git / GitHub / GitLab / Bitbucket / Docker / Nginx / Ubuntu / ESLint / Prettier / Jira / ClickUp / Splunk / Google Analytics / Auth0 / Batch
+Axios / Splunk / Google Analytics
+
+<sub>SECURITY</sub><br>
+Auth0 / JWT
 
 <br>
 
