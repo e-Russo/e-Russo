@@ -1,7 +1,5 @@
-<a href="https://github.com/e-Russo/readme-header">
-<img alt="Arsenic Acid" src="https://header.emanuele.app/header.svg?title=Arsenic%7CAcid&amp;left=A.A.&amp;right=%7Byear%7D&amp;tag=H3AsO4&amp;footer_left=TYPESCRIPT%20%2F%20REACT%20%2F%20ENTERPRISE%20WEB#gh-dark-mode-only" width="100%">
-<img alt="Arsenic Acid" src="https://header.emanuele.app/header.svg?title=Arsenic%7CAcid&amp;left=A.A.&amp;right=%7Byear%7D&amp;tag=H3AsO4&amp;footer_left=TYPESCRIPT%20%2F%20REACT%20%2F%20ENTERPRISE%20WEB&amp;theme=light#gh-light-mode-only" width="100%">
-</a>
+<a href="https://github.com/e-Russo/readme-header#gh-dark-mode-only"><img alt="Arsenic Acid" src="https://header.emanuele.app/header.svg?title=Arsenic%7CAcid&amp;left=A.A.&amp;right=%7Byear%7D&amp;tag=H3AsO4&amp;footer_left=TYPESCRIPT%20%2F%20REACT%20%2F%20ENTERPRISE%20WEB#gh-dark-mode-only" width="100%"></a>
+<a href="https://github.com/e-Russo/readme-header#gh-light-mode-only"><img alt="Arsenic Acid" src="https://header.emanuele.app/header.svg?title=Arsenic%7CAcid&amp;left=A.A.&amp;right=%7Byear%7D&amp;tag=H3AsO4&amp;footer_left=TYPESCRIPT%20%2F%20REACT%20%2F%20ENTERPRISE%20WEB&amp;theme=light#gh-light-mode-only" width="100%"></a>
 
 <br>
 <br>
